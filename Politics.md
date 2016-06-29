@@ -60,5 +60,13 @@ Player assigned to this role has MODS rank for ATM's group and can setup and rem
 
 ### Plot Owner
 
-Such role could be granted or revoked to player either by voters' decision or by doing steps specified in the law (for example by buying plot - player could become owner)
+Look at 'Plots' section for more details.
+
+## Plots
+
+Plots could be created by player with role 'Land manager' by putting 4 noteblocks in the shape of recatngle on the same Y level and left clicking one of noteblocks withredstone dust.
+
+Plot's ownership could be granted to player either by voters' decision or by doing steps specified in the law (for example by buying plot - player could become owner).
 Player which is owning plot - has 'build' permission to all Apparatus' bastions placed in this plot.
+
+Plot ownership could be specified in laws as requirement of how to become voter.
