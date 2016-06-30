@@ -64,7 +64,10 @@ Look at 'Plots' section for more details.
 
 ## Plots
 
-Plots could be created by player with role 'Land manager' by putting 4 noteblocks in the shape of recatngle on the same Y level and left clicking one of noteblocks withredstone dust.
+Plots could be created by player with role 'Land manager' by putting 2 noteblocks on the same Y level and left clicking one of noteblocks with redstone dust - will be created plot in rectangle shape (to determine rectangle used 2 last put noteblocks).
+Noteblocks could be removed after plot created.
+
+If any block in the plot is left clicked by sign item - will be shown details of this block.
 
 Plot's ownership could be granted to player either by voters' decision or by doing steps specified in the law (for example by buying plot - player could become owner).
 Player which is owning plot - has 'build' permission to all Apparatus' bastions placed in this plot.
