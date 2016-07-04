@@ -73,3 +73,14 @@ Plot's ownership could be granted to player either by voters' decision or by doi
 Player which is owning plot - has 'build' permission to all Apparatus' bastions placed in this plot.
 
 Plot ownership could be specified in laws as requirement of how to become voter.
+
+It is possible to specify so that bastioned plot could be build only using groups which belongs to Apparatus.
+This will provide more control to the plot from government's side.
+
+## Laws
+
+Law is the set of rules which are specifying life cycle of Apparatus.
+
+Following rules are allowed:
+
+- Duration of voting process in days. Min value is 1 day.
