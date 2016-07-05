@@ -83,4 +83,14 @@ Law is the set of rules which are specifying life cycle of Apparatus.
 
 Following rules are allowed:
 
-- Duration of voting process in days. Min value is 1 day.
+- Duration of 'accept new voter' voting process in days. Min value is 1 day. Default value is 4 days.
+- Duration of 'kick voter' voting process in days. Min value is 1 day. Default value is 4 days.
+- Duration of 'accept new law' voting process in days. Min value is 1 day. Default value is 4 days.
+- Duration of 'revoke law' voting process in days. Min value is 1 day. Default value is 4 days.
+- Allowed or not allowed to complete voting process if it has just 2 choices and number of voters who voted for one of choices is more than 50% of total voters (which voted or not voted at the moment). Default value is 'Allowed'.
+- Allowed or not allowed voting right for pearled player. Default value is 'Allowed'.
+- Min percent of votes needed to accept new voter. Default value is 50%.
+- Min percent of votes needed to kick voter. Default value is 50%.
+- Min percent of votes needed to accept new law. Min value is 50%. Default value is 50%.
+- Min percent of votes needed to accept revoke law. Min value is 50%. Default value is 50%.
+- Max number of simultaneous laws one voter could propose for voting Min value is 1. Default value is 1.
