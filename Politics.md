@@ -134,7 +134,9 @@ Referendum could be initiated to vote for the following:
 Could be initiated by any voter for electing someone to proposed role.
 
 Election process split to 2 stages:
+
 1. Nomination - when any voter could nominate them self for this appointment
+
 2. Voting - when voters voting for candidacy
 
 ### Quiz
