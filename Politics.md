@@ -29,6 +29,8 @@ There are allowed creation of following custom named roles:
 - Group Manager, requires one or more groups associated
 - Land Manager, requires one or more groups associated
 
+Custom named role could be created by any voter.
+
 Following roles will be automatically created:
 - Bank Director
 - Bank Manager
@@ -83,13 +85,15 @@ Law is the set of rules which are specifying life cycle of Apparatus.
 
 Following rules are allowed:
 
+- Is secret ballot used. Default value is 'Yes'.
+- Duration of nomination during election. Min value is 1 day. Default value is 2 days.
 - Duration of 'accept new voter' voting process in days. Min value is 1 day. Default value is 4 days.
 - Duration of 'kick voter' voting process in days. Min value is 1 day. Default value is 4 days.
 - Duration of 'accept new law' voting process in days. Min value is 1 day. Default value is 4 days.
 - Duration of 'revoke law' voting process in days. Min value is 1 day. Default value is 4 days.
 - Duration of 'grant role' voting process in days. Min value is 1 day. Default value is 4 days.
 - Duration of 'revoke role' voting process in days. Min value is 1 day. Default value is 4 days.
-- Allowed or not allowed to complete voting process if it has just 2 choices and number of voters who voted for one of choices is more than 50% of total voters (which voted or not voted at the moment). Default value is 'Allowed'.
+- Allowed or not allowed to complete voting process if this is not quiz and number of voters who voted for one of choices is more than 50% of total voters (which voted or not voted at the moment). Default value is 'Allowed'.
 - Allowed or not allowed voting right for pearled player. Default value is 'Allowed'.
 - Min percent of votes needed to accept new voter. Default value is 50%.
 - Min percent of votes needed to kick voter. Default value is 50%.
@@ -97,4 +101,42 @@ Following rules are allowed:
 - Min percent of votes needed to accept revoke law. Min value is 50%. Default value is 50%.
 - Min percent of votes needed to grant role to some player. Default value is 50%.
 - Min percent of votes needed to revoke role from some player. Default value is 50%.
-- Max number of simultaneous laws one voter could propose for voting Min value is 1. Default value is 1.
+- Max number of simultaneous 'voting processes' one voter could propose on referendum. Min value is 1. Default value is 1.
+
+Law could be created by any voter and then proposed on referendum.
+
+TODO: need to add rules about plots and banks.
+
+## Voting
+
+There are following types of voting:
+- Referendum
+- Election
+- Quiz
+
+Any voter could initiate voting process.
+
+Any voting always has one more choice - 'do not support this voting'.
+If number of votes for this choice is at least 50% then such voting is considered as not valid.
+
+### Referendum
+
+Referendum could be initiated to vote for the following:
+- Accept new voter
+- Kick voter
+- Accept new law
+- Revoke law
+- Grant role to some player(s)
+- Revoke role from some player(s)
+
+### Election
+
+Could be initiated by any voter for electing someone to proposed role.
+
+Election process split to 2 stages:
+1. Nomination - when any voter could nominate them self for this appointment
+2. Voting - when voters voting for candidacy
+
+### Quiz
+
+Could be initiated by any voter just for informative purpose - so see what option voters prefer.
