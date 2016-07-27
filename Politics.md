@@ -14,7 +14,7 @@ Apparatus could contain any number of groups but limited by some value specified
 ### How group could be added to Apparatus
 
 Group could be added to Apparatus only by owner of the group.
-Group could be accepted to Apparatus by decision of voters. If voter is only one and is the same as owner of transited group - then decision about accepting is approving automatically.
+Group accepted by apparatus automatically.
 After group transited to Apparatus - then only owner of this group is Apparatus, all other members of the group are removed.
 
 ### How group could be removed from Apparatus
